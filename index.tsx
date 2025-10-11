@@ -16,13 +16,6 @@ export default function YouTubeSEOTool() {
   const [allUsers, setAllUsers] = useState([]);
   const [showSettings, setShowSettings] = useState(false);
   
-  // API Configuration
-  const [apiConfig, setApiConfig] = useState({
-    geminiKey: 'AIzaSyBuRYu6IhGmGStJRvBEW1BcaRD5M2YZ7CU',
-    supabaseUrl: 'https://pgxdozxuwhrsojupzdmc.supabase.co',
-    supabaseKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBneGRvenh1d2hyc29qdXB6ZG1jIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTk1MzU4NzMsImV4cCI6MjA3NTExMTg3M30.XR0_Fg79m-sY5wrfXWDwptCnRxWL8b-JlDABVbopH9o'
-  });
-
   // Add custom font
   useEffect(() => {
     const link = document.createElement('link');
